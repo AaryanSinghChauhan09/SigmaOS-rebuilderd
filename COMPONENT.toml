@@ -1,0 +1,16 @@
+[component]
+name = "rebuilderd"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "rebuilderd port — distributed build orchestration"
+upstream = ["https://github.com/archlinux/rebuilderd"]
+
+[contract]
+provides = ["build-queue", "worker-model", "pkg-status"]
+depends_on = ["devtools"]
+
+[maturity]
+status = "Beta"
+test_evidence = "cargo test: rebuilderd tests pass"
+next_milestone = "Hardware and runtime integration"
