@@ -17,6 +17,6 @@ pub mod status;
 pub mod worker;
 
 pub use error::RebuilderdError;
-pub use queue::{BuildJob, BuildQueue, JobState, QueueStats, schedule_next};
+pub use queue::{schedule_next, BuildJob, BuildQueue, JobState, QueueStats};
 pub use status::{BuildStatus, PackageStatus, StatusReport};
 pub use worker::{Worker, WorkerConfig, WorkerState, WorkerStats};

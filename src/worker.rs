@@ -152,7 +152,10 @@ mod tests {
 
     #[test]
     fn test_can_build_repo() {
-        let w = Worker::new(WorkerConfig { repos: vec!["extra".into(), "multilib".into()], ..Default::default() });
+        let w = Worker::new(WorkerConfig {
+            repos: vec!["extra".into(), "multilib".into()],
+            ..Default::default()
+        });
         assert!(w.can_build("extra"));
         assert!(!w.can_build("core"));
     }

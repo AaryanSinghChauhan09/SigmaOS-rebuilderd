@@ -19,8 +19,13 @@ fn test_status_report() {
     let r = StatusReport {
         worker: "w".into(),
         packages: vec![PackageStatus {
-            repo: "extra".into(), pkgname: "x".into(), pkgver: "1".into(),
-            status: BuildStatus::Success, worker: "w".into(), timestamp: 0, log_url: None,
+            repo: "extra".into(),
+            pkgname: "x".into(),
+            pkgver: "1".into(),
+            status: BuildStatus::Success,
+            worker: "w".into(),
+            timestamp: 0,
+            log_url: None,
         }],
         timestamp: 0,
     };

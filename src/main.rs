@@ -10,11 +10,17 @@ fn main() {
     match q.schedule_next(&w.config.name) {
         Ok(job) => {
             w.start_build(job.id).unwrap();
-            println!("rebuilderd: building {}-{} ({})", job.pkgname, job.pkgver, job.repo);
+            println!(
+                "rebuilderd: building {}-{} ({})",
+                job.pkgname, job.pkgver, job.repo
+            );
             w.finish_build(true);
         }
         Err(e) => eprintln!("rebuilderd: {e}"),
     }
     let s = q.stats();
-    println!("queue: {} queued, {} done, {} failed", s.queued, s.done, s.failed);
+    println!(
+        "queue: {} queued, {} done, {} failed",
+        s.queued, s.done, s.failed
+    );
 }

@@ -67,7 +67,10 @@ pub struct BuildQueue {
 impl BuildQueue {
     /// New empty queue.
     pub fn new() -> Self {
-        Self { jobs: Vec::new(), next_id: 1 }
+        Self {
+            jobs: Vec::new(),
+            next_id: 1,
+        }
     }
 
     /// Enqueue a job.
@@ -95,22 +98,22 @@ impl BuildQueue {
 
     /// Mark a job done/failed.
     pub fn finish(&mut self, id: u64, success: bool) -> Result<(), crate::RebuilderdError> {
-        let job = self
-            .jobs
-            .iter_mut()
-            .find(|j| j.id == id)
-            .ok_or_else(|| crate::RebuilderdError::InvalidTransition(format!("job {id} not found")))?;
-        job.state = if success { JobState::Done } else { JobState::Failed };
+        let job = self.jobs.iter_mut().find(|j| j.id == id).ok_or_else(|| {
+            crate::RebuilderdError::InvalidTransition(format!("job {id} not found"))
+        })?;
+        job.state = if success {
+            JobState::Done
+        } else {
+            JobState::Failed
+        };
         Ok(())
     }
 
     /// Cancel a queued job.
     pub fn cancel(&mut self, id: u64) -> Result<(), crate::RebuilderdError> {
-        let job = self
-            .jobs
-            .iter_mut()
-            .find(|j| j.id == id)
-            .ok_or_else(|| crate::RebuilderdError::InvalidTransition(format!("job {id} not found")))?;
+        let job = self.jobs.iter_mut().find(|j| j.id == id).ok_or_else(|| {
+            crate::RebuilderdError::InvalidTransition(format!("job {id} not found"))
+        })?;
         if job.state != JobState::Queued {
             return Err(crate::RebuilderdError::InvalidTransition(
                 "only queued jobs can be cancelled".into(),
@@ -160,7 +163,10 @@ pub struct QueueStats {
 }
 
 /// Schedule next job (convenience wrapper).
-pub fn schedule_next(queue: &mut BuildQueue, worker: &str) -> Result<BuildJob, crate::RebuilderdError> {
+pub fn schedule_next(
+    queue: &mut BuildQueue,
+    worker: &str,
+) -> Result<BuildJob, crate::RebuilderdError> {
     queue.schedule_next(worker)
 }
 
