@@ -20,3 +20,7 @@ cargo fmt --check
 - Follow SOLID, DRY, KISS, YAGNI; fail-fast errors; secure defaults.
 - Tests follow AAA pattern. Component manifest: `COMPONENT.toml`.
   Interconnect: `tools-sigmaos.sh`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-rebuilderd-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
