@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rebuilderd-maintenance
-description: Maintain SigmaOS-rebuilderd (system): rebuilderd port — distributed build orchestration
+description: "Maintain SigmaOS-rebuilderd (system): rebuilderd port — distributed build orchestration"
 ---
 
 # SigmaOS-rebuilderd Maintenance & Parity Skill
