@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-rebuilderd
 - **Description:** rebuilderd port — distributed build orchestration
-- **Implementation:** Rust crate — 6 source file(s), ~544 LOC
+- **Implementation:** Rust — 7 source file(s), ~577 LOC + 1 shell script(s), ~66 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
