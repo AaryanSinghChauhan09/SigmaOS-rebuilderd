@@ -1,12 +1,11 @@
 # Changelog
 
-All notable changes to `SigmaOS-rebuilderd` are documented in this file.
-
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
-
-## [Unreleased]
+## Unreleased
 
 ### Added
 
-- Initial SigmaOS component implementation: rebuilderd port — distributed build orchestration.
+- port rebuilderd to Rust — build orchestration core (2026-11-22, `ea03f3b`)
+
+### Fixed
+
+- Cargo.toml license field Apache-2.0 -> GPL-3.0-or-later (2026-12-08, `2992397`)
