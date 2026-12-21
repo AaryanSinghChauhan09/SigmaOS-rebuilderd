@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-rebuilderd` code, tests, manifests, o
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "build-queue", "worker-model", "pkg-status" |
 | **Depends on** | "devtools" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Beta
+- **Test Evidence:** cargo test: rebuilderd tests pass
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** component-ci.yml
+- **Git State:** `main` @ 97c67d8; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
