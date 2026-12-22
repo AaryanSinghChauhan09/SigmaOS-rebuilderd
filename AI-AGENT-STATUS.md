@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** build-queue, worker-model, pkg-status
-- **Depends on:** devtools
+- **Depends on:** SigmaOS-devtools
 
 ## What's next
 
