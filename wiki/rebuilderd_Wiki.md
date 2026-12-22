@@ -8,7 +8,7 @@ SigmaOS-rebuilderd is a SigmaOS component. **Language:** rust · **Tier:** 2 · 
 
 **Provides:** `build-queue`, `worker-model`, `pkg-status`
 
-**Depends on:** `devtools`
+**Depends on:** `SigmaOS-devtools`
 
 **License:** GPL-3.0-or-later · **Maturity:** Beta
 
