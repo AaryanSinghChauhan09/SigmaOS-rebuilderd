@@ -6,7 +6,7 @@ rebuilderd port — distributed build orchestration
 
 SigmaOS-rebuilderd is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `build-queue` `worker-model` `pkg-status`
+**Provides:** `build-queue`, `worker-model`, `pkg-status`
 
 **Depends on:** `devtools`
 
