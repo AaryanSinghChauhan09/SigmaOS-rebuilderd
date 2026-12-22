@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "rebuilderd port — distributed build orchestration"
-upstream = ["https://github.com/archlinux/rebuilderd"]
+upstream = ["https://gitlab.archlinux.org/rebuilderd/rebuilderd"]
 
 [contract]
 provides = ["build-queue", "worker-model", "pkg-status"]
