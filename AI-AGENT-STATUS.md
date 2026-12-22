@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** build-queue, worker-model, pkg-status
+- **Provides:** `build-queue`, `worker-model`, `pkg-status`
 - **Depends on:** devtools
 
 ## What's next
