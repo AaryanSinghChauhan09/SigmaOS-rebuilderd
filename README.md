@@ -35,4 +35,4 @@ GPL-3.0-or-later
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
-- [SigmaOS-devtools](https://github.com/AaryanSinghChauhan09/SigmaOS-devtools) — declared dependency
+- [SigmaOS-devtools](https://github.com/AaryanSinghChauhan09/SigmaOS-devtools) — Arch devtools port — chroot builds, db-update, commitpkg
