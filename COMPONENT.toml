@@ -1,5 +1,5 @@
 [component]
-name = "rebuilderd"
+name = "SigmaOS-rebuilderd"
 tier = 2
 stability = "beta"
 language = "rust"
