@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-rebuilderd` code, tests, manifests, o
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
 | **Provides** | "build-queue", "worker-model", "pkg-status" |
-| **Depends on** | "devtools" |
+| **Depends on** | "SigmaOS-devtools" |
 
 ## 2. Current Status
 
